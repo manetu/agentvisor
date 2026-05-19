@@ -104,8 +104,8 @@ TMP_DIR="$(mktemp -d)"
 # Download archive
 # ---------------------------------------------------------------------------
 
-ARCHIVE="${BINARY_NAME}_${VERSION}_${OS}_${ARCH}.tar.gz"
-CHECKSUMS="${BINARY_NAME}_${VERSION}_checksums.txt"
+ARCHIVE="${BINARY_NAME}-${OS}-${ARCH}-${VERSION}.tar.gz"
+CHECKSUMS="checksums.txt"
 BASE_URL="https://github.com/${GITHUB_REPO}/releases/download/v${VERSION}"
 
 echo "Downloading ${ARCHIVE}..."
@@ -174,6 +174,9 @@ case ":${PATH}:" in
 esac
 
 echo ""
+echo "NOTE: AgentVisor binaries require a valid Manetu license key to run."
+echo "Contact Manetu at https://manetu.com for licensing information."
+echo ""
 echo "Next steps:"
 echo "  agentvisor --help"
-echo "  agentvisor template create my-agent"
+echo "  agentvisor template create chatbot-agent"
