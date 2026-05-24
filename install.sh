@@ -74,7 +74,7 @@ esac
 # ---------------------------------------------------------------------------
 
 if [ -n "${AGENTVISOR_VERSION:-}" ]; then
-    VERSION="${AGENTVISOR_VERSION}"
+    VERSION="${AGENTVISOR_VERSION#v}"
 else
     echo "Detecting latest version..."
     LATEST_URL="$(curl -fsSL -o /dev/null -w "%{url_effective}" \
@@ -104,7 +104,7 @@ TMP_DIR="$(mktemp -d)"
 # Download archive
 # ---------------------------------------------------------------------------
 
-ARCHIVE="${BINARY_NAME}-${OS}-${ARCH}-${VERSION}.tar.gz"
+ARCHIVE="${BINARY_NAME}-${OS}-${ARCH}-v${VERSION}.tar.gz"
 CHECKSUMS="checksums.txt"
 BASE_URL="https://github.com/${GITHUB_REPO}/releases/download/v${VERSION}"
 
