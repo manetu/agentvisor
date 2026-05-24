@@ -175,7 +175,7 @@ esac
 
 echo ""
 echo "NOTE: AgentVisor binaries require a valid Manetu license key to run."
-echo "Contact Manetu at https://manetu.com for licensing information."
+echo "Contact Manetu at https://manetu.com/agentvisor for licensing information."
 echo ""
 echo "Next steps:"
 echo "  agentvisor --help"
